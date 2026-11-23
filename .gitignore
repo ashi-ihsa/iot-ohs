@@ -5,6 +5,7 @@
 
 # Installed dependencies and generated output
 node_modules/
+local-monitoring/nodered-data/
 dist/
 build/
 coverage/

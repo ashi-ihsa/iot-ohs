@@ -1,0 +1,2500 @@
+[
+    {
+        "id": "124c0fbeb49ea440",
+        "type": "tab",
+        "label": "MQTT Simulation",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "1cce37293b97015e",
+        "type": "tab",
+        "label": "Main Page",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "e0b5283c361bab7c",
+        "type": "tab",
+        "label": "Detail Page",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "72b7e8e98e137a24",
+        "type": "tab",
+        "label": "Admin Page",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "e678c1da7c0b75d5",
+        "type": "tab",
+        "label": "Telegram Bot",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "53718128c3164672",
+        "type": "group",
+        "z": "124c0fbeb49ea440",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "ff27f4744b8bf77e",
+            "eb758e8cc68416c5",
+            "d4c65d31cfdeb54a",
+            "f011a009f69c980d",
+            "9577b14c610dc5bc",
+            "e73ecc24efa88f90",
+            "e99d4e44fee95420",
+            "c0ada8815863de3c",
+            "e15d83c25cdbd793"
+        ],
+        "x": 54,
+        "y": 119,
+        "w": 792,
+        "h": 282
+    },
+    {
+        "id": "55099955b93fbf44",
+        "type": "group",
+        "z": "124c0fbeb49ea440",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "c047ef561f92954c",
+            "023a9b23954c5c96",
+            "2b6885ad5572e8b4",
+            "bb76b852a6bcfaa4",
+            "1c1d0cdf7a6907cb",
+            "ad1b0e71dec3661b",
+            "12a4a310a73171c3",
+            "94056e09aff3a818",
+            "0e0f7e9b75355a67"
+        ],
+        "x": 54,
+        "y": 459,
+        "w": 812,
+        "h": 322
+    },
+    {
+        "id": "981885b4dae7ccc8",
+        "type": "group",
+        "z": "1cce37293b97015e",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "e43b2b691c47f623",
+            "5f9f67e817de9325",
+            "b63563908f96a887",
+            "a833b41b9f35836c",
+            "60ba16d3ebd238d4",
+            "dce0b43ec4d3d96a",
+            "6c580698168988fd",
+            "87a8c09ed83cd463",
+            "9fbfcda7edb557d6"
+        ],
+        "x": 34,
+        "y": 199,
+        "w": 872,
+        "h": 282
+    },
+    {
+        "id": "7757bdbe198f6618",
+        "type": "group",
+        "z": "124c0fbeb49ea440",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "1977533da8ae752f",
+            "588e7ccfe1b33fcb",
+            "f32cc26b0cdb9a75",
+            "43a9edb9206fce73",
+            "038e0dcf38fde4e2"
+        ],
+        "x": 54,
+        "y": 839,
+        "w": 492,
+        "h": 262
+    },
+    {
+        "id": "579d682a835fad6a",
+        "type": "group",
+        "z": "124c0fbeb49ea440",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "75f8f0079e92ebf6",
+            "79fb97e7bf238565",
+            "eceeddd284c19a0b",
+            "ff29c67db628bfc0"
+        ],
+        "x": 64,
+        "y": 1139,
+        "w": 802,
+        "h": 142
+    },
+    {
+        "id": "7bf03d53ebd87e8e",
+        "type": "mqtt-broker",
+        "name": "EMQX",
+        "broker": "${MQTT_SERVER}",
+        "port": "${MQTT_PORT}",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "093c90bf70dd308c",
+        "type": "telegram bot",
+        "botname": "iot-ohs-monitoring",
+        "usernames": "",
+        "chatids": "",
+        "baseapiurl": "",
+        "testenvironment": false,
+        "updatemode": "polling",
+        "pollinterval": 300,
+        "usesocks": false,
+        "sockshost": "",
+        "socksprotocol": "socks5",
+        "socksport": 6667,
+        "socksusername": "anonymous",
+        "sockspassword": "",
+        "bothost": "",
+        "botpath": "",
+        "localbothost": "0.0.0.0",
+        "localbotport": 8443,
+        "publicbotport": 8443,
+        "privatekey": "",
+        "certificate": "",
+        "useselfsignedcertificate": false,
+        "sslterminated": false,
+        "verboselogging": false
+    },
+    {
+        "id": "efa3e2147a748e94",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-contrib-telegrambot": "17.1.3",
+            "@flowfuse/node-red-dashboard": "1.30.2",
+            "node-red-contrib-postgresql": "0.15.4",
+            "@flowfuse/node-red-dashboard-2-ui-iframe": "1.1.0",
+            "node-red-contrib-web-worldmap": "5.8.1"
+        }
+    },
+    {
+        "id": "21d634062bc643da",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "01d261776662dce7",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094ce",
+            "bgPage": "#eeeeee",
+            "groupBg": "#ffffff",
+            "groupOutline": "#cccccc"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "d43ae0a6b6e1670a",
+        "type": "ui-page",
+        "name": "Main",
+        "ui": "21d634062bc643da",
+        "path": "/main",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "01d261776662dce7",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "ea81d3641aaee14e",
+        "type": "ui-page",
+        "name": "Detail",
+        "ui": "21d634062bc643da",
+        "path": "/detail",
+        "icon": "shield-account",
+        "layout": "grid",
+        "theme": "01d261776662dce7",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 2,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "86c9ba65bc03d208",
+        "type": "ui-page",
+        "name": "Admin",
+        "ui": "21d634062bc643da",
+        "path": "/admin",
+        "icon": "cog",
+        "layout": "grid",
+        "theme": "01d261776662dce7",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 3,
+        "className": "",
+        "visible": true,
+        "disabled": false
+    },
+    {
+        "id": "024fb7bac2a84454",
+        "type": "ui-group",
+        "name": "User Registration Form",
+        "page": "86c9ba65bc03d208",
+        "width": "12",
+        "height": 1,
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "ca86a234d7b3b70a",
+        "type": "postgreSQLConfig",
+        "name": "IOT_MQTT",
+        "host": "PGHOST",
+        "hostFieldType": "env",
+        "port": "PGPORT",
+        "portFieldType": "env",
+        "database": "PGDATABASE",
+        "databaseFieldType": "env",
+        "ssl": "false",
+        "sslFieldType": "bool",
+        "applicationName": "",
+        "applicationNameType": "str",
+        "max": 10,
+        "maxFieldType": "num",
+        "idle": 1000,
+        "idleFieldType": "num",
+        "connectionTimeout": 10000,
+        "connectionTimeoutFieldType": "num",
+        "user": "PGUSER",
+        "userFieldType": "env",
+        "password": "PGPASSWORD",
+        "passwordFieldType": "env"
+    },
+    {
+        "id": "e3894d50364ff51d",
+        "type": "ui-group",
+        "name": "Device Management Table",
+        "page": "86c9ba65bc03d208",
+        "width": "12",
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "4174d699c847fa69",
+        "type": "ui-group",
+        "name": "Edit User",
+        "page": "86c9ba65bc03d208",
+        "width": "12",
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "false",
+        "disabled": "false",
+        "groupType": "dialog"
+    },
+    {
+        "id": "cc70a85021b328ca",
+        "type": "ui-group",
+        "name": "Key Performance Indicator",
+        "page": "d43ae0a6b6e1670a",
+        "width": "4",
+        "height": "8",
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "2f64fcbd7b5155e6",
+        "type": "ui-group",
+        "name": "Peta Sebaran Pekerja",
+        "page": "d43ae0a6b6e1670a",
+        "width": "8",
+        "height": "8",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "82047501bfe607f1",
+        "type": "ui-spacer",
+        "group": "cc70a85021b328ca",
+        "name": "spacer",
+        "tooltip": "",
+        "order": 1,
+        "width": "4",
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "28e2bfc62f7d3719",
+        "type": "ui-spacer",
+        "group": "cc70a85021b328ca",
+        "name": "spacer",
+        "tooltip": "",
+        "order": 4,
+        "width": "4",
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "88193ff74374b93e",
+        "type": "ui-spacer",
+        "group": "cc70a85021b328ca",
+        "name": "spacer",
+        "tooltip": "",
+        "order": 6,
+        "width": "4",
+        "height": "2",
+        "className": ""
+    },
+    {
+        "id": "e74b8357bcc09234",
+        "type": "ui-group",
+        "name": "Real Time Worker Status",
+        "page": "d43ae0a6b6e1670a",
+        "width": "12",
+        "height": 1,
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "9d209de757247a9c",
+        "type": "ui-group",
+        "name": "Fall Table",
+        "page": "ea81d3641aaee14e",
+        "width": "12",
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "ff27f4744b8bf77e",
+        "type": "inject",
+        "z": "124c0fbeb49ea440",
+        "g": "53718128c3164672",
+        "name": "Every Second Telemetry",
+        "props": [],
+        "repeat": "2",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "1",
+        "topic": "",
+        "x": 210,
+        "y": 220,
+        "wires": [
+            [
+                "9577b14c610dc5bc",
+                "c0ada8815863de3c"
+            ]
+        ]
+    },
+    {
+        "id": "eb758e8cc68416c5",
+        "type": "inject",
+        "z": "124c0fbeb49ea440",
+        "g": "53718128c3164672",
+        "name": "Every 5 Minutes Alert",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "369",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "360",
+        "topic": "",
+        "payload": "FALL DETECTED",
+        "payloadType": "str",
+        "x": 200,
+        "y": 360,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d4c65d31cfdeb54a",
+        "type": "mqtt out",
+        "z": "124c0fbeb49ea440",
+        "g": "53718128c3164672",
+        "name": "",
+        "topic": "823890/telemetry/device-2",
+        "qos": "0",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "7bf03d53ebd87e8e",
+        "x": 700,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "f011a009f69c980d",
+        "type": "mqtt out",
+        "z": "124c0fbeb49ea440",
+        "g": "53718128c3164672",
+        "name": "",
+        "topic": "823890/alert/device-2",
+        "qos": "1",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "7bf03d53ebd87e8e",
+        "x": 680,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "9577b14c610dc5bc",
+        "type": "function",
+        "z": "124c0fbeb49ea440",
+        "g": "53718128c3164672",
+        "name": "Dummy Data",
+        "func": "msg.payload = {\n    latitude: (Math.random() * ( -6.1 - -6.3) + -6.3).toFixed(6),\n    longitude: (Math.random() * (106.9 - 106.7) + 106.7).toFixed(6),\n    spo2: Math.floor(Math.random() * (100 - 90 + 1) + 90), \n    bpm: Math.floor(Math.random() * (110 - 60 + 1) + 60)  \n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 450,
+        "y": 220,
+        "wires": [
+            [
+                "d4c65d31cfdeb54a"
+            ]
+        ]
+    },
+    {
+        "id": "e73ecc24efa88f90",
+        "type": "comment",
+        "z": "124c0fbeb49ea440",
+        "g": "53718128c3164672",
+        "name": "MQTT Data Simulation",
+        "info": "",
+        "x": 180,
+        "y": 160,
+        "wires": [],
+        "icon": "node-red/alert.svg"
+    },
+    {
+        "id": "c047ef561f92954c",
+        "type": "mqtt in",
+        "z": "124c0fbeb49ea440",
+        "g": "55099955b93fbf44",
+        "name": "",
+        "topic": "823890/telemetry/+",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "7bf03d53ebd87e8e",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 170,
+        "y": 560,
+        "wires": [
+            [
+                "2b6885ad5572e8b4"
+            ]
+        ]
+    },
+    {
+        "id": "023a9b23954c5c96",
+        "type": "mqtt in",
+        "z": "124c0fbeb49ea440",
+        "g": "55099955b93fbf44",
+        "name": "",
+        "topic": "823890/alert/+",
+        "qos": "1",
+        "datatype": "utf8",
+        "broker": "7bf03d53ebd87e8e",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 150,
+        "y": 680,
+        "wires": [
+            [
+                "1c1d0cdf7a6907cb"
+            ]
+        ]
+    },
+    {
+        "id": "2b6885ad5572e8b4",
+        "type": "function",
+        "z": "124c0fbeb49ea440",
+        "g": "55099955b93fbf44",
+        "name": "Prepare Telemetry Payload & KPI Processing",
+        "func": "const topicParts = msg.topic.split('/');\nconst deviceId = topicParts[topicParts.length - 1];\nconst validWorkers = global.get(\"validWorkers\") || [];\n\nif (!validWorkers.includes(deviceId)) {\n    node.warn(\"Akses Ditolak: Device ID \" + deviceId + \" tidak terdaftar.\");\n    return null;\n}\n\nlet data = (typeof msg.payload === \"string\") ? JSON.parse(msg.payload) : msg.payload;\nconst now = Date.now();\nconst isoTimestamp = new Date(now).toISOString();\n\nconst formattedTime = new Date(now).toLocaleString('id-ID', {\n    day: 'numeric',\n    month: 'long',\n    year: 'numeric',\n    hour: '2-digit',\n    minute: '2-digit',\n    second: '2-digit',\n});\n\nconst bpmValue = parseInt(data.bpm || 0);\nconst workerStatus = (bpmValue > 100) ? \"High BPM\" : \"Normal\";\n\n// 1. Update Global State workerStatus\nconst currentWorkers = global.get(\"workerStatus\") || {};\nconst workers = { ...currentWorkers };\n\nconst workerData = {\n    id: deviceId,\n    bpm: bpmValue,\n    spo2: data.spo2,\n    latitude: data.latitude,\n    longitude: data.longitude,\n    timestamp: now,\n    lastSeen: formattedTime,\n    status: workerStatus\n};\n\nworkers[deviceId] = workerData;\nglobal.set(\"workerStatus\", workers);\n\n// 2. Kalkulasi KPI Terpusat\nlet activeCount = 0;\nlet normalCount = 0;\nlet dangerCount = 0;\nconst TEN_MINUTES_IN_MS = 10 * 60 * 1000;\n\nObject.values(workers).forEach(w => {\n    if (!w.timestamp) return;\n    const timeDiff = now - w.timestamp;\n    const isActive = timeDiff <= TEN_MINUTES_IN_MS && timeDiff >= 0;\n\n    if (isActive) {\n        activeCount++;\n        if (w.status === \"Normal\") normalCount++;\n        else if (w.status === \"High BPM\") dangerCount++;\n    }\n});\n\nglobal.set(\"workerKPI\", {\n    isActive: activeCount,\n    isNormal: normalCount,\n    isDanger: dangerCount\n});\n\n// 3. Query Postgres\nmsg.query = 'INSERT INTO telemetries (\"deviceId\", timestamp, longitude, latitude, heartrate, spo2) VALUES ($1, $2, $3, $4, $5, $6);';\nmsg.params = [\n    deviceId,\n    isoTimestamp,\n    data.longitude,\n    data.latitude,\n    bpmValue,\n    data.spo2\n];\n\n// 4. Struktur Output yang Konsisten untuk Link Node\nmsg.deviceId = deviceId;\nmsg.telemetryData = workerData;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 470,
+        "y": 560,
+        "wires": [
+            [
+                "bb76b852a6bcfaa4",
+                "94056e09aff3a818"
+            ]
+        ]
+    },
+    {
+        "id": "bb76b852a6bcfaa4",
+        "type": "postgresql",
+        "z": "124c0fbeb49ea440",
+        "g": "55099955b93fbf44",
+        "name": "",
+        "query": "",
+        "postgreSQLConfig": "ca86a234d7b3b70a",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 770,
+        "y": 560,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "1c1d0cdf7a6907cb",
+        "type": "function",
+        "z": "124c0fbeb49ea440",
+        "g": "55099955b93fbf44",
+        "name": "Prepare Alert Payload",
+        "func": "const topicParts = msg.topic.split('/');\nconst deviceId = topicParts[topicParts.length - 1];\nconst validWorkers = global.get(\"validWorkers\") || [];\n\nif (validWorkers.includes(deviceId)) {\n    // 1. Query Postgres untuk Log Alert\n    msg.query = 'INSERT INTO alerts (\"deviceId\", timestamp) VALUES ($1, $2);';\n    msg.params = [deviceId, new Date().toISOString()];\n\n    // 2. Ambil Lat & Lon terkini dari Global Context\n    const workers = global.get(\"workerStatus\") || {};\n    const currentWorker = workers[deviceId] || {};\n\n    // 3. Payload Seragam untuk Telegram & Detail Table\n    msg.payload = {\n        deviceId: deviceId,\n        lat: currentWorker.latitude || 0,\n        lon: currentWorker.longitude || 0,\n        timestamp: new Date().toISOString(),\n        status: \"FALL DETECTED\"\n    };\n\n    return msg;\n}\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 680,
+        "wires": [
+            [
+                "ad1b0e71dec3661b",
+                "0e0f7e9b75355a67"
+            ]
+        ]
+    },
+    {
+        "id": "ad1b0e71dec3661b",
+        "type": "postgresql",
+        "z": "124c0fbeb49ea440",
+        "g": "55099955b93fbf44",
+        "name": "",
+        "query": "",
+        "postgreSQLConfig": "ca86a234d7b3b70a",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 570,
+        "y": 680,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "12a4a310a73171c3",
+        "type": "comment",
+        "z": "124c0fbeb49ea440",
+        "g": "55099955b93fbf44",
+        "name": "MQTT to Database",
+        "info": "",
+        "x": 170,
+        "y": 500,
+        "wires": [],
+        "icon": "node-red/alert.svg"
+    },
+    {
+        "id": "94056e09aff3a818",
+        "type": "link out",
+        "z": "124c0fbeb49ea440",
+        "g": "55099955b93fbf44",
+        "name": "Worker Data",
+        "mode": "link",
+        "links": [
+            "435f42bbc7d2aa77"
+        ],
+        "x": 715,
+        "y": 620,
+        "wires": []
+    },
+    {
+        "id": "0e0f7e9b75355a67",
+        "type": "link out",
+        "z": "124c0fbeb49ea440",
+        "g": "55099955b93fbf44",
+        "name": "Worker Alert",
+        "mode": "link",
+        "links": [
+            "ea4dd901a147483a",
+            "f0c1f58f2d40dbdd"
+        ],
+        "x": 525,
+        "y": 740,
+        "wires": []
+    },
+    {
+        "id": "e99d4e44fee95420",
+        "type": "mqtt out",
+        "z": "124c0fbeb49ea440",
+        "g": "53718128c3164672",
+        "name": "",
+        "topic": "823890/telemetry/device-1",
+        "qos": "0",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "7bf03d53ebd87e8e",
+        "x": 700,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "c0ada8815863de3c",
+        "type": "function",
+        "z": "124c0fbeb49ea440",
+        "g": "53718128c3164672",
+        "name": "Dummy Data",
+        "func": "msg.payload = {\n    latitude: (Math.random() * ( -6.1 - -6.3) + -6.3).toFixed(6),\n    longitude: (Math.random() * (106.9 - 106.7) + 106.7).toFixed(6),\n    spo2: Math.floor(Math.random() * (100 - 90 + 1) + 90), \n    bpm: Math.floor(Math.random() * (110 - 60 + 1) + 60)  \n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 450,
+        "y": 280,
+        "wires": [
+            [
+                "e99d4e44fee95420"
+            ]
+        ]
+    },
+    {
+        "id": "1977533da8ae752f",
+        "type": "inject",
+        "z": "124c0fbeb49ea440",
+        "g": "7757bdbe198f6618",
+        "name": "validWorkers",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "validWorkers",
+        "payloadType": "global",
+        "x": 170,
+        "y": 940,
+        "wires": [
+            [
+                "588e7ccfe1b33fcb"
+            ]
+        ]
+    },
+    {
+        "id": "588e7ccfe1b33fcb",
+        "type": "debug",
+        "z": "124c0fbeb49ea440",
+        "g": "7757bdbe198f6618",
+        "name": "Global State",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 430,
+        "y": 940,
+        "wires": []
+    },
+    {
+        "id": "f32cc26b0cdb9a75",
+        "type": "inject",
+        "z": "124c0fbeb49ea440",
+        "g": "7757bdbe198f6618",
+        "name": "workerStatus",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "workerStatus",
+        "payloadType": "global",
+        "x": 170,
+        "y": 1000,
+        "wires": [
+            [
+                "588e7ccfe1b33fcb"
+            ]
+        ]
+    },
+    {
+        "id": "43a9edb9206fce73",
+        "type": "comment",
+        "z": "124c0fbeb49ea440",
+        "g": "7757bdbe198f6618",
+        "name": "Global State",
+        "info": "",
+        "x": 150,
+        "y": 880,
+        "wires": [],
+        "icon": "node-red/alert.svg"
+    },
+    {
+        "id": "e15d83c25cdbd793",
+        "type": "inject",
+        "z": "124c0fbeb49ea440",
+        "g": "53718128c3164672",
+        "name": "Uji MQTT",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "FALL DETECTED",
+        "payloadType": "str",
+        "x": 160,
+        "y": 280,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "9e89923d87d48a48",
+        "type": "comment",
+        "z": "124c0fbeb49ea440",
+        "name": "To-Do List",
+        "info": "",
+        "x": 120,
+        "y": 60,
+        "wires": [],
+        "icon": "node-red/file.svg"
+    },
+    {
+        "id": "038e0dcf38fde4e2",
+        "type": "inject",
+        "z": "124c0fbeb49ea440",
+        "g": "7757bdbe198f6618",
+        "name": "workerKPI",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "workerKPI",
+        "payloadType": "global",
+        "x": 160,
+        "y": 1060,
+        "wires": [
+            [
+                "588e7ccfe1b33fcb"
+            ]
+        ]
+    },
+    {
+        "id": "965e5ef7469afd2e",
+        "type": "catch",
+        "z": "124c0fbeb49ea440",
+        "name": "",
+        "scope": null,
+        "uncaught": false,
+        "x": 540,
+        "y": 60,
+        "wires": [
+            [
+                "03c852aadbd01e06"
+            ]
+        ]
+    },
+    {
+        "id": "03c852aadbd01e06",
+        "type": "debug",
+        "z": "124c0fbeb49ea440",
+        "name": "Log Postgres Error",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "error",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 730,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "75f8f0079e92ebf6",
+        "type": "inject",
+        "z": "124c0fbeb49ea440",
+        "g": "579d682a835fad6a",
+        "name": "Hourly Janitor Trigger",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "3600",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 210,
+        "y": 1240,
+        "wires": [
+            [
+                "79fb97e7bf238565"
+            ]
+        ]
+    },
+    {
+        "id": "79fb97e7bf238565",
+        "type": "function",
+        "z": "124c0fbeb49ea440",
+        "g": "579d682a835fad6a",
+        "name": "Cleanup Old WorkerStatus",
+        "func": "// 1. Ambil data workerStatus saat ini dari Global Context\nconst workers = global.get(\"workerStatus\") || {};\nconst now = Date.now();\nconst TWENTY_FOUR_HOURS_IN_MS = 24 * 60 * 60 * 1000;\n\nlet initialCount = 0;\nlet cleanedCount = 0;\nconst updatedWorkers = {};\n\n// 2. Filter worker: Hapus yang sudah offline lebih dari 24 jam\nObject.entries(workers).forEach(([deviceId, workerData]) => {\n    initialCount++;\n    if (workerData.timestamp) {\n        const timeDiff = now - workerData.timestamp;\n        // Simpan hanya jika timestamp masih dalam rentang 24 jam terakhir\n        if (timeDiff <= TWENTY_FOUR_HOURS_IN_MS) {\n            updatedWorkers[deviceId] = workerData;\n        } else {\n            cleanedCount++;\n        }\n    } else {\n        // Hapus jika data tidak memiliki timestamp valid\n        cleanedCount++;\n    }\n});\n\n// 3. Simpan kembali data yang sudah bersih ke Global Context\nglobal.set(\"workerStatus\", updatedWorkers);\n\n// 4. Kirim log ringkasan untuk monitoring\nmsg.payload = {\n    status: \"Janitor cleanup completed\",\n    totalBefore: initialCount,\n    removedCount: cleanedCount,\n    totalRemaining: Object.keys(updatedWorkers).length,\n    timestamp: new Date().toISOString()\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 1240,
+        "wires": [
+            [
+                "eceeddd284c19a0b"
+            ]
+        ]
+    },
+    {
+        "id": "eceeddd284c19a0b",
+        "type": "debug",
+        "z": "124c0fbeb49ea440",
+        "g": "579d682a835fad6a",
+        "name": "Log Janitor Cleanup",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 720,
+        "y": 1240,
+        "wires": []
+    },
+    {
+        "id": "72f63dc08564b459",
+        "type": "comment",
+        "z": "124c0fbeb49ea440",
+        "name": "Prompt Gemini",
+        "info": "Bertindaklah sebagai pakar Node-RED. Aku memiliki masalah pada sistemku dan ingin kamu memberikan solusinya.\n\nAturan Jawaban:\n1. Jangan berikan full JSON utuh kecuali aku minta.\n2. Jelaskan struktur perbaikannya dengan format:\n-Alur Flow (Urutan hubungan antar node: Node A ➔ Node B ➔ Node C).\n-Langkah & Detail Perbaikan per node.\n-Kodingan Perbaikan (Function Node / Settingan).\n-Potongan JSON Khusus (hanya untuk node baru jika diperlukan).\n3. Berikan penjelasan yang singkat, padat, dan to the point.\n4. Di akhir, berikan analisis apakah flow/konfigurasi yang sudah kubuat sudah aman atau belum.\n\nDetail Masalah:\n\nFlow / Node Saat Ini:\n",
+        "x": 290,
+        "y": 60,
+        "wires": [],
+        "icon": "node-red/cog.svg"
+    },
+    {
+        "id": "ff29c67db628bfc0",
+        "type": "comment",
+        "z": "124c0fbeb49ea440",
+        "g": "579d682a835fad6a",
+        "name": "Garbage Collector",
+        "info": "",
+        "x": 180,
+        "y": 1180,
+        "wires": []
+    },
+    {
+        "id": "435f42bbc7d2aa77",
+        "type": "link in",
+        "z": "1cce37293b97015e",
+        "name": "Worker Data",
+        "links": [
+            "94056e09aff3a818"
+        ],
+        "x": 745,
+        "y": 60,
+        "wires": [
+            [
+                "ce8909e41f8ec414"
+            ]
+        ]
+    },
+    {
+        "id": "e43b2b691c47f623",
+        "type": "ui-iframe",
+        "z": "1cce37293b97015e",
+        "g": "981885b4dae7ccc8",
+        "name": "iFrame Peta Sebaran Pekerja",
+        "group": "2f64fcbd7b5155e6",
+        "order": 1,
+        "src": "/worldmap",
+        "width": "8",
+        "height": "8",
+        "x": 190,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "b4913dd0c8a6f2eb",
+        "type": "worldmap",
+        "z": "1cce37293b97015e",
+        "name": "",
+        "lat": "",
+        "lon": "",
+        "zoom": "",
+        "layer": "OSMC",
+        "cluster": "",
+        "maxage": "",
+        "usermenu": "hide",
+        "layers": "show",
+        "panit": "false",
+        "panlock": "false",
+        "zoomlock": "false",
+        "hiderightclick": "false",
+        "coords": "none",
+        "showgrid": "false",
+        "showruler": "false",
+        "allowFileDrop": "false",
+        "path": "/worldmap",
+        "overlist": "",
+        "maplist": "OSMC",
+        "mapname": "",
+        "mapurl": "",
+        "mapopt": "",
+        "mapwms": false,
+        "x": 1160,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "ce8909e41f8ec414",
+        "type": "function",
+        "z": "1cce37293b97015e",
+        "name": "Format Worldmap Payload",
+        "func": "function createWorldmapPayload(worker) {\n    return {\n        name: worker.id,\n        lat: parseFloat(worker.latitude),\n        lon: parseFloat(worker.longitude),\n        icon: \"user\",\n        iconColor: worker.status === \"High BPM\" ? \"red\" : \"green\",\n        layer: \"Workers\",\n        tooltip: `Worker: ${worker.id} | BPM: ${worker.bpm} (${worker.status})`,\n        popup: `<b>ID:</b> ${worker.id}<br><b>BPM:</b> ${worker.bpm}<br><b>Status:</b> ${worker.status}<br><b>Last Seen:</b> ${worker.lastSeen}`\n    };\n}\n\n// Kasus 1: Broadcast Seluruh Worker saat Startup\nif (msg.deviceId === \"all\") {\n    const workers = global.get(\"workerStatus\") || {};\n    Object.values(workers).forEach(worker => {\n        if (worker.latitude && worker.longitude) {\n            node.send({ payload: createWorldmapPayload(worker) });\n        }\n    });\n    return null;\n}\n\n// Kasus 2: Realtime Stream dari MQTT\nconst worker = msg.telemetryData;\nif (worker && worker.latitude && worker.longitude) {\n    msg.payload = createWorldmapPayload(worker);\n    return msg;\n}\n\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 940,
+        "y": 120,
+        "wires": [
+            [
+                "b4913dd0c8a6f2eb"
+            ]
+        ]
+    },
+    {
+        "id": "5f9f67e817de9325",
+        "type": "ui-text",
+        "z": "1cce37293b97015e",
+        "g": "981885b4dae7ccc8",
+        "group": "cc70a85021b328ca",
+        "order": 2,
+        "width": "2",
+        "height": "2",
+        "name": "Pekerja Aktif",
+        "label": "Pekerja Aktif",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "style": true,
+        "font": "",
+        "fontSize": "30",
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload.isActive",
+        "valueType": "msg",
+        "x": 690,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "b63563908f96a887",
+        "type": "ui-text",
+        "z": "1cce37293b97015e",
+        "g": "981885b4dae7ccc8",
+        "group": "cc70a85021b328ca",
+        "order": 3,
+        "width": "2",
+        "height": "2",
+        "name": "Pekerja Normal",
+        "label": "Normal",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "style": true,
+        "font": "",
+        "fontSize": "30",
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload.isNormal",
+        "valueType": "msg",
+        "x": 700,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "a833b41b9f35836c",
+        "type": "ui-text",
+        "z": "1cce37293b97015e",
+        "g": "981885b4dae7ccc8",
+        "group": "cc70a85021b328ca",
+        "order": 5,
+        "width": "4",
+        "height": "2",
+        "name": "Pekerja Warning",
+        "label": "Bahaya",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "style": true,
+        "font": "",
+        "fontSize": "30",
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload.isDanger",
+        "valueType": "msg",
+        "x": 700,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "60ba16d3ebd238d4",
+        "type": "ui-table",
+        "z": "1cce37293b97015e",
+        "g": "981885b4dae7ccc8",
+        "group": "e74b8357bcc09234",
+        "name": "Table Status Pekerja Realtime",
+        "label": "",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "maxrows": "5",
+        "passthru": false,
+        "autocols": false,
+        "showSearch": true,
+        "deselect": true,
+        "selectionType": "none",
+        "columns": [
+            {
+                "title": "Device ID",
+                "key": "id",
+                "keyType": "key",
+                "type": "text",
+                "width": "",
+                "align": "start"
+            },
+            {
+                "title": "Heart Rate",
+                "key": "bpm",
+                "keyType": "key",
+                "type": "text",
+                "width": "",
+                "align": "start"
+            },
+            {
+                "title": "SPO2",
+                "key": "spo2",
+                "keyType": "key",
+                "type": "text",
+                "width": "",
+                "align": "start"
+            },
+            {
+                "title": "Status",
+                "key": "status",
+                "keyType": "key",
+                "type": "text",
+                "width": "",
+                "align": "start"
+            },
+            {
+                "title": "Last Seen",
+                "key": "lastSeen",
+                "keyType": "key",
+                "type": "text",
+                "width": "",
+                "align": "start"
+            }
+        ],
+        "mobileBreakpoint": "sm",
+        "mobileBreakpointType": "defaults",
+        "action": "replace",
+        "className": "",
+        "x": 750,
+        "y": 440,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "dce0b43ec4d3d96a",
+        "type": "comment",
+        "z": "1cce37293b97015e",
+        "g": "981885b4dae7ccc8",
+        "name": "User Interface Main",
+        "info": "",
+        "x": 150,
+        "y": 240,
+        "wires": [],
+        "icon": "node-red/alert.svg"
+    },
+    {
+        "id": "6c580698168988fd",
+        "type": "function",
+        "z": "1cce37293b97015e",
+        "g": "981885b4dae7ccc8",
+        "name": "Formatted WorkerKPI",
+        "func": "// Mengambil data global, berikan nilai default (misal {} atau null) jika belum ada\nconst kpiData = global.get(\"workerKPI\") || {\n    isActive: 0,\n    isNormal: 0,\n    isDanger: 0,\n};\n\nmsg.payload = kpiData;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 320,
+        "wires": [
+            [
+                "5f9f67e817de9325",
+                "b63563908f96a887",
+                "a833b41b9f35836c"
+            ]
+        ]
+    },
+    {
+        "id": "87a8c09ed83cd463",
+        "type": "function",
+        "z": "1cce37293b97015e",
+        "g": "981885b4dae7ccc8",
+        "name": "Update Data to Table",
+        "func": "// 1. Ambil snapshot data worker dari global context\nconst workers = global.get(\"workerStatus\") || {}; \n\n// 2. Ubah objek ke dalam bentuk Array untuk ui-table\nconst workerArray = Object.values(workers);\n\n// 3. Jika data kosong, batalkan pengiriman agar tidak re-render UI secara sia-sia\nif (workerArray.length === 0) {\n    return null;\n}\n\nmsg.payload = workerArray;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 440,
+        "wires": [
+            [
+                "60ba16d3ebd238d4"
+            ]
+        ]
+    },
+    {
+        "id": "94e02588dffcdd69",
+        "type": "postgresql",
+        "z": "1cce37293b97015e",
+        "name": "Get Worker Status Data",
+        "query": "SELECT DISTINCT ON (\"deviceId\") *\nFROM telemetries\nORDER BY \"deviceId\", timestamp DESC;",
+        "postgreSQLConfig": "ca86a234d7b3b70a",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 370,
+        "y": 120,
+        "wires": [
+            [
+                "549185d97adff200"
+            ]
+        ]
+    },
+    {
+        "id": "549185d97adff200",
+        "type": "function",
+        "z": "1cce37293b97015e",
+        "name": "Update Global for workerStatus",
+        "func": "const rawArray = msg.payload;\nconst workers = {};\nrawArray.forEach(item => {\n    const dateObj = new Date(item.timestamp);\n    const formattedTime = dateObj.toLocaleString('id-ID', {\n        day: 'numeric',\n        month: 'long',\n        year: 'numeric',\n        hour: '2-digit',\n        minute: '2-digit',        \n        second: '2-digit',    \n    });\n    workers[item.deviceId] = {\n        id: item.deviceId,\n        bpm: item.heartrate,\n        latitude: item.latitude,\n        longitude: item.longitude,\n        lastSeen: formattedTime,\n        status: (item.heartrate > 100) ? \"High BPM\" : \"Normal\"    \n    }\n});\n    \nglobal.set(\"workerStatus\", workers); \nmsg.deviceId = \"all\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 630,
+        "y": 120,
+        "wires": [
+            [
+                "ce8909e41f8ec414"
+            ]
+        ]
+    },
+    {
+        "id": "298027ed43c39a3a",
+        "type": "inject",
+        "z": "1cce37293b97015e",
+        "name": "Inject Once Start",
+        "props": [],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 150,
+        "y": 120,
+        "wires": [
+            [
+                "94e02588dffcdd69"
+            ]
+        ]
+    },
+    {
+        "id": "37059e7163803c7f",
+        "type": "catch",
+        "z": "1cce37293b97015e",
+        "name": "",
+        "scope": null,
+        "uncaught": false,
+        "x": 400,
+        "y": 60,
+        "wires": [
+            [
+                "5bc8f3fb56508ce6"
+            ]
+        ]
+    },
+    {
+        "id": "5bc8f3fb56508ce6",
+        "type": "debug",
+        "z": "1cce37293b97015e",
+        "name": "Log Postgres Error",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "error",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 590,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "9fbfcda7edb557d6",
+        "type": "inject",
+        "z": "1cce37293b97015e",
+        "g": "981885b4dae7ccc8",
+        "name": "Trigger UI Update (3s)",
+        "props": [],
+        "repeat": "3",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 190,
+        "y": 320,
+        "wires": [
+            [
+                "6c580698168988fd",
+                "87a8c09ed83cd463"
+            ]
+        ]
+    },
+    {
+        "id": "14f98c9999213b54",
+        "type": "inject",
+        "z": "e0b5283c361bab7c",
+        "name": "Inject Once Start",
+        "props": [],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 150,
+        "y": 120,
+        "wires": [
+            [
+                "f77974064937a108"
+            ]
+        ]
+    },
+    {
+        "id": "f77974064937a108",
+        "type": "postgresql",
+        "z": "e0b5283c361bab7c",
+        "name": "Get Alert Data",
+        "query": "SELECT * FROM alerts ORDER BY timestamp DESC;",
+        "postgreSQLConfig": "ca86a234d7b3b70a",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 360,
+        "y": 120,
+        "wires": [
+            [
+                "c418d6db64fc011a"
+            ]
+        ]
+    },
+    {
+        "id": "ea4dd901a147483a",
+        "type": "link in",
+        "z": "e0b5283c361bab7c",
+        "name": "link in 1",
+        "links": [
+            "0e0f7e9b75355a67"
+        ],
+        "x": 425,
+        "y": 60,
+        "wires": [
+            [
+                "68f94ac6ba5f1fbe",
+                "c418d6db64fc011a"
+            ]
+        ]
+    },
+    {
+        "id": "68f94ac6ba5f1fbe",
+        "type": "function",
+        "z": "e0b5283c361bab7c",
+        "name": "Format Global Alert & Audio",
+        "func": "const deviceId = (msg.params && msg.params[0]) ? msg.params[0] : \"Pekerja\";\nconst audioUrl = \"https://actions.google.com/sounds/v1/alarms/alarm_clock.ogg\";\n\n// Menggabungkan pesan teks dan tag HTML audio\nmsg.payload = `\n    <div style=\"display: flex; align-items: center; gap: 8px;\">\n        <span>⚠️ BAHAYA: Worker ${deviceId} TERJATUH! Segera lakukan pengecekan!</span>\n        <audio autoplay style=\"display:none;\">\n            <source src=\"${audioUrl}\" type=\"audio/ogg\">\n        </audio>\n    </div>\n`;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 60,
+        "wires": [
+            [
+                "264583172c33774f"
+            ]
+        ]
+    },
+    {
+        "id": "264583172c33774f",
+        "type": "ui-notification",
+        "z": "e0b5283c361bab7c",
+        "ui": "21d634062bc643da",
+        "position": "bottom right",
+        "colorDefault": true,
+        "color": "#000000",
+        "displayTime": "5",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": false,
+        "dismissText": "Close",
+        "allowConfirm": true,
+        "confirmText": "Konfirmasi",
+        "raw": true,
+        "className": "",
+        "name": "",
+        "x": 860,
+        "y": 60,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "c418d6db64fc011a",
+        "type": "function",
+        "z": "e0b5283c361bab7c",
+        "name": "Format Alert Table",
+        "func": "let rawData = msg.payload;\nlet alertHistory = flow.get(\"alertHistory\") || [];\n\nif (Array.isArray(rawData)) {\n    // Initial Load dari Postgres\n    alertHistory = rawData.map(item => ({\n        \"Device ID\": item.deviceId || item.id || \"-\",\n        \"Timestamp\": new Date(item.timestamp || Date.now()).toLocaleString('id-ID', {\n            day: 'numeric', month: 'short', year: 'numeric',\n            hour: '2-digit', minute: '2-digit', second: '2-digit'\n        }),\n        \"Status\": \"FALL DETECTED\"\n    }));\n} else if (rawData && typeof rawData === 'object') {\n    // Realtime alert dari MQTT\n    const newAlert = {\n        \"Device ID\": rawData.deviceId || rawData.id || \"-\",\n        \"Timestamp\": new Date(rawData.timestamp || Date.now()).toLocaleString('id-ID', {\n            day: 'numeric', month: 'short', year: 'numeric',\n            hour: '2-digit', minute: '2-digit', second: '2-digit'\n        }),\n        \"Status\": \"FALL DETECTED\"\n    };\n    alertHistory.unshift(newAlert); // Masukkan ke posisi paling atas\n}\n\nif (alertHistory.length > 50) {\n    alertHistory = alertHistory.slice(0, 50); // Batasi maksimal 50 baris\n}\n\nflow.set(\"alertHistory\", alertHistory);\nmsg.payload = alertHistory;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 590,
+        "y": 120,
+        "wires": [
+            [
+                "be4dc3620f24dae5"
+            ]
+        ]
+    },
+    {
+        "id": "be4dc3620f24dae5",
+        "type": "ui-table",
+        "z": "e0b5283c361bab7c",
+        "group": "9d209de757247a9c",
+        "name": "",
+        "label": "",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "maxrows": 0,
+        "passthru": false,
+        "autocols": true,
+        "showSearch": true,
+        "deselect": true,
+        "selectionType": "none",
+        "columns": [],
+        "mobileBreakpoint": "sm",
+        "mobileBreakpointType": "defaults",
+        "action": "replace",
+        "className": "",
+        "x": 830,
+        "y": 120,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "89be312e1404c096",
+        "type": "ui-form",
+        "z": "72b7e8e98e137a24",
+        "name": "User Registration Form",
+        "group": "024fb7bac2a84454",
+        "label": "",
+        "order": 1,
+        "width": "0",
+        "height": "0",
+        "options": [
+            {
+                "label": "ID MQTT",
+                "key": "id",
+                "type": "text",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "Nama Pekerja",
+                "key": "name",
+                "type": "text",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "Nomor Telpon",
+                "key": "phone_number",
+                "type": "text",
+                "required": false,
+                "rows": null
+            }
+        ],
+        "formValue": {
+            "id": "",
+            "name": "",
+            "phone_number": ""
+        },
+        "payload": "",
+        "submit": "Add User",
+        "cancel": "clear",
+        "resetOnSubmit": true,
+        "topic": "topic",
+        "topicType": "msg",
+        "splitLayout": "",
+        "className": "",
+        "passthru": false,
+        "dropdownOptions": [],
+        "x": 170,
+        "y": 220,
+        "wires": [
+            [
+                "86741f7338e4d894"
+            ]
+        ]
+    },
+    {
+        "id": "ea811e18823ba960",
+        "type": "postgresql",
+        "z": "72b7e8e98e137a24",
+        "name": "",
+        "query": "",
+        "postgreSQLConfig": "ca86a234d7b3b70a",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 630,
+        "y": 220,
+        "wires": [
+            [
+                "e5f92aaf64d5d52d"
+            ]
+        ]
+    },
+    {
+        "id": "86741f7338e4d894",
+        "type": "function",
+        "z": "72b7e8e98e137a24",
+        "name": "Prepare Insert Payload",
+        "func": "const id = msg.payload.id;\nconst name = msg.payload.name;\nconst phone_number = msg.payload.phone_number;\n\nmsg.query = \"INSERT INTO workers (id, name, phone_number) VALUES ( $1, $2, $3 ) ON CONFLICT (id) DO NOTHING;\";\n\nmsg.params = [id, name, phone_number];\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 220,
+        "wires": [
+            [
+                "ea811e18823ba960"
+            ]
+        ]
+    },
+    {
+        "id": "7898c0cfe8d0d346",
+        "type": "postgresql",
+        "z": "72b7e8e98e137a24",
+        "name": "Get Workers Data",
+        "query": "SELECT id, name, phone_number FROM workers ORDER BY id ASC;",
+        "postgreSQLConfig": "ca86a234d7b3b70a",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 590,
+        "y": 80,
+        "wires": [
+            [
+                "98274732e18ef1f2",
+                "8ddf38d7170f82cd"
+            ]
+        ]
+    },
+    {
+        "id": "98274732e18ef1f2",
+        "type": "function",
+        "z": "72b7e8e98e137a24",
+        "name": "Mapping DB data to Table",
+        "func": "const workers = msg.payload;\n\nmsg.payload = workers.map(worker => {\n    return {\n        id: worker.id,\n        name: worker.name,\n        phone_number: worker.phone_number,\n    };\n});\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 850,
+        "y": 80,
+        "wires": [
+            [
+                "3377ccb4da3fcb0d"
+            ]
+        ]
+    },
+    {
+        "id": "e545335cb1bef61f",
+        "type": "ui-notification",
+        "z": "72b7e8e98e137a24",
+        "ui": "21d634062bc643da",
+        "position": "center center",
+        "colorDefault": true,
+        "color": "#000000",
+        "displayTime": "",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": true,
+        "dismissText": "Close",
+        "allowConfirm": true,
+        "confirmText": "Delete",
+        "raw": false,
+        "className": "",
+        "name": "Worker Deletion Confimation",
+        "x": 1920,
+        "y": 40,
+        "wires": [
+            [
+                "68905a57d2cfc144"
+            ]
+        ]
+    },
+    {
+        "id": "31fa8b31728c2154",
+        "type": "function",
+        "z": "72b7e8e98e137a24",
+        "name": "Delete Confirmation",
+        "func": "flow.set(\"delete_user\", msg.payload);\nmsg.payload = \"Apakah Anda yakin ingin menghapus user: \" + msg.payload.name + \"?\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1660,
+        "y": 40,
+        "wires": [
+            [
+                "e545335cb1bef61f"
+            ]
+        ]
+    },
+    {
+        "id": "68905a57d2cfc144",
+        "type": "switch",
+        "z": "72b7e8e98e137a24",
+        "name": "is Confirm?",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "confirm_clicked",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 2150,
+        "y": 40,
+        "wires": [
+            [
+                "72eb0ab8e5745aa4"
+            ]
+        ]
+    },
+    {
+        "id": "1979861f7cf8d64a",
+        "type": "postgresql",
+        "z": "72b7e8e98e137a24",
+        "name": "",
+        "query": "",
+        "postgreSQLConfig": "ca86a234d7b3b70a",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 2590,
+        "y": 40,
+        "wires": [
+            [
+                "b9904db914a9a8a1"
+            ]
+        ]
+    },
+    {
+        "id": "72eb0ab8e5745aa4",
+        "type": "function",
+        "z": "72b7e8e98e137a24",
+        "name": "Prepare Delete Payload",
+        "func": "let user = flow.get(\"delete_user\");\nmsg.query = \"DELETE FROM workers WHERE id = $1;\";\nmsg.params = [user.id]; \nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2370,
+        "y": 40,
+        "wires": [
+            [
+                "1979861f7cf8d64a"
+            ]
+        ]
+    },
+    {
+        "id": "717a303a1088f29c",
+        "type": "ui-form",
+        "z": "72b7e8e98e137a24",
+        "name": "Edit User Form",
+        "group": "4174d699c847fa69",
+        "label": "",
+        "order": 1,
+        "width": "0",
+        "height": "0",
+        "options": [
+            {
+                "label": "ID MQTT",
+                "key": "id",
+                "type": "text",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "Nama Pekerja",
+                "key": "name",
+                "type": "text",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "Nomor Telpon",
+                "key": "phone_number",
+                "type": "text",
+                "required": false,
+                "rows": null
+            }
+        ],
+        "formValue": {
+            "id": "",
+            "name": "",
+            "phone_number": ""
+        },
+        "payload": "",
+        "submit": "Edit User",
+        "cancel": "clear",
+        "resetOnSubmit": true,
+        "topic": "topic",
+        "topicType": "msg",
+        "splitLayout": "",
+        "className": "",
+        "passthru": false,
+        "dropdownOptions": [],
+        "x": 2140,
+        "y": 120,
+        "wires": [
+            [
+                "b8b4e1b2e6a15d41",
+                "a21937c221cb09d9"
+            ]
+        ]
+    },
+    {
+        "id": "73686b91302eab04",
+        "type": "postgresql",
+        "z": "72b7e8e98e137a24",
+        "name": "",
+        "query": "",
+        "postgreSQLConfig": "ca86a234d7b3b70a",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 2590,
+        "y": 120,
+        "wires": [
+            [
+                "3a115d2a2555ca6b"
+            ]
+        ]
+    },
+    {
+        "id": "b8b4e1b2e6a15d41",
+        "type": "function",
+        "z": "72b7e8e98e137a24",
+        "name": "Prepare Edit Payload",
+        "func": "let userId = flow.get(\"edit_userId\");\nlet updatedData = msg.payload;\n\nmsg.query = \"UPDATE workers SET name = $1, phone_number = $2 WHERE id = $3;\";\nmsg.params = [updatedData.name, updatedData.phone_number, userId];\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2380,
+        "y": 120,
+        "wires": [
+            [
+                "73686b91302eab04"
+            ]
+        ]
+    },
+    {
+        "id": "a21937c221cb09d9",
+        "type": "function",
+        "z": "72b7e8e98e137a24",
+        "name": "Edit Form Pop-up Close",
+        "func": "msg.payload = {\n    groups: {\n        hide: [\n            { group: '4174d699c847fa69' } // Menggunakan ID asli Group Edit User Anda\n        ]\n    }\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2390,
+        "y": 180,
+        "wires": [
+            [
+                "a1282d0b7f10e6c1"
+            ]
+        ]
+    },
+    {
+        "id": "8c5363f14f053e86",
+        "type": "ui-control",
+        "z": "72b7e8e98e137a24",
+        "name": "Auto Load on Connect",
+        "ui": "21d634062bc643da",
+        "events": "all",
+        "x": 160,
+        "y": 280,
+        "wires": [
+            [
+                "3484a354a5756b99"
+            ]
+        ]
+    },
+    {
+        "id": "3484a354a5756b99",
+        "type": "switch",
+        "z": "72b7e8e98e137a24",
+        "name": "is Connected?",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "connect",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 380,
+        "y": 280,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "72abe1e75d6e8892",
+        "type": "change",
+        "z": "72b7e8e98e137a24",
+        "name": "Reset Payload after Create Update Delete",
+        "rules": [
+            {
+                "t": "delete",
+                "p": "payload",
+                "pt": "msg"
+            },
+            {
+                "t": "delete",
+                "p": "query",
+                "pt": "msg"
+            },
+            {
+                "t": "delete",
+                "p": "params",
+                "pt": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 280,
+        "y": 140,
+        "wires": [
+            [
+                "7898c0cfe8d0d346"
+            ]
+        ]
+    },
+    {
+        "id": "f925639acd173179",
+        "type": "switch",
+        "z": "72b7e8e98e137a24",
+        "name": "Delete / Update Switch",
+        "property": "topic",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "delete",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "edit",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 1380,
+        "y": 80,
+        "wires": [
+            [
+                "31fa8b31728c2154"
+            ],
+            [
+                "aa93e6baeaf48fcd"
+            ]
+        ]
+    },
+    {
+        "id": "3377ccb4da3fcb0d",
+        "type": "ui-template",
+        "z": "72b7e8e98e137a24",
+        "group": "e3894d50364ff51d",
+        "page": "",
+        "ui": "",
+        "name": "Device Management Table",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "<template>\n    <v-card flat>\n        <v-card-title class=\"d-flex align-center pe-2\">\n            <v-text-field v-model=\"search\" prepend-inner-icon=\"mdi-magnify\" label=\"Cari Pekerja...\" single-line\n                hide-details variant=\"outlined\" density=\"compact\"></v-text-field>\n        </v-card-title>\n\n        <v-divider></v-divider>\n\n        <v-data-table :headers=\"headers\" :items=\"msg?.payload\" :search=\"search\" class=\"elevation-1\">\n            <template v-slot:item.action=\"{ item }\">\n                <!-- <div class=\"d-flex justify-center align-center\">\n                    <v-btn icon size=\"x-small\" color=\"primary\" variant=\"tonal\" @click=\"sendAction('edit', item)\">\n                        <v-icon size=\"small\">mdi-pencil</v-icon>\n                    </v-btn>\n                \n                    <div class=\"mx-1\"></div>\n                \n                    <v-btn icon size=\"x-small\" color=\"error\" variant=\"tonal\" @click=\"sendAction('delete', item)\">\n                        <v-icon size=\"small\">mdi-delete</v-icon>\n                    </v-btn>\n                </div> -->\n                <div class=\"d-flex justify-center align-center gap-20\">\n                    <v-icon color=\"primary\" class=\"cursor-pointer\" @click=\"sendAction('edit', item)\">\n                        mdi-pencil\n                    </v-icon>\n                \n                    <v-icon color=\"error\" class=\"cursor-pointer\" @click=\"sendAction('delete', item)\">\n                        mdi-delete\n                    </v-icon>\n                </div>\n            </template>\n            \n        </v-data-table>\n    </v-card>\n</template>\n\n<script>\n    export default {\n    data() {\n        return {\n            search: '',\n            headers: [\n                { title: 'ID User', key: 'id', sortable: true },\n                { title: 'Nama Pekerja', key: 'name' },\n                { title: 'No. Telepon', key: 'phone_number' },\n                { title: 'Aksi', key: 'action', sortable: false, align: 'center', width:'200px'},\n            ],\n        }\n    },\n    methods: {\n        sendAction(type, rowData) {\n            // Mengirim data ke Node-RED output\n            this.send({\n                topic: type,\n                payload: rowData\n            });\n        }\n    }\n}\n</script>",
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1120,
+        "y": 80,
+        "wires": [
+            [
+                "f925639acd173179"
+            ]
+        ]
+    },
+    {
+        "id": "b9904db914a9a8a1",
+        "type": "link out",
+        "z": "72b7e8e98e137a24",
+        "name": "Delete Worker Data",
+        "mode": "link",
+        "links": [
+            "5cf11df6aad96530"
+        ],
+        "x": 2715,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "5cf11df6aad96530",
+        "type": "link in",
+        "z": "72b7e8e98e137a24",
+        "name": "Create Update Delete Operation",
+        "links": [
+            "3a115d2a2555ca6b",
+            "b9904db914a9a8a1",
+            "e5f92aaf64d5d52d"
+        ],
+        "x": 75,
+        "y": 140,
+        "wires": [
+            [
+                "72abe1e75d6e8892"
+            ]
+        ]
+    },
+    {
+        "id": "e5f92aaf64d5d52d",
+        "type": "link out",
+        "z": "72b7e8e98e137a24",
+        "name": "Create Worker Data",
+        "mode": "link",
+        "links": [
+            "5cf11df6aad96530"
+        ],
+        "x": 755,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "3a115d2a2555ca6b",
+        "type": "link out",
+        "z": "72b7e8e98e137a24",
+        "name": "Update Worker Data",
+        "mode": "link",
+        "links": [
+            "5cf11df6aad96530"
+        ],
+        "x": 2715,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "8ddf38d7170f82cd",
+        "type": "function",
+        "z": "72b7e8e98e137a24",
+        "name": "Update Global for validWorkers",
+        "func": "const workers = msg.payload;\nconst validIds = workers.map(w => w.id);\nglobal.set(\"validWorkers\", validIds);\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 870,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "aa93e6baeaf48fcd",
+        "type": "function",
+        "z": "72b7e8e98e137a24",
+        "name": "Open Dialog & Prep Data",
+        "func": "flow.set(\"edit_userId\", msg.payload.id);\n\n// Output 1: Data untuk diisi ke Form Edit\nconst formMsg = {\n    payload: {\n        \"id\": msg.payload.id,\n        \"name\": msg.payload.name,\n        \"phone_number\": msg.payload.phone_number\n    }\n};\n\n// Output 2: Perintah ke UI Control untuk membuka Dialog\nconst ctrlMsg = {\n    payload: {\n        groups: {\n            show: [{ group: '4174d699c847fa69' }]\n        }\n    }\n};\n\nreturn [formMsg, ctrlMsg];",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1670,
+        "y": 140,
+        "wires": [
+            [
+                "25438a6a739b59b0"
+            ],
+            [
+                "a1282d0b7f10e6c1"
+            ]
+        ]
+    },
+    {
+        "id": "a1282d0b7f10e6c1",
+        "type": "ui-control",
+        "z": "72b7e8e98e137a24",
+        "name": "",
+        "ui": "21d634062bc643da",
+        "events": "all",
+        "x": 1920,
+        "y": 180,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "25438a6a739b59b0",
+        "type": "delay",
+        "z": "72b7e8e98e137a24",
+        "name": "",
+        "pauseType": "delay",
+        "timeout": "1",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": false,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 1920,
+        "y": 120,
+        "wires": [
+            [
+                "717a303a1088f29c"
+            ]
+        ]
+    },
+    {
+        "id": "d8b1f7a75f709e18",
+        "type": "inject",
+        "z": "72b7e8e98e137a24",
+        "name": "Inject Once Start",
+        "props": [],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 350,
+        "y": 80,
+        "wires": [
+            [
+                "7898c0cfe8d0d346"
+            ]
+        ]
+    },
+    {
+        "id": "799743eb8ad19a6d",
+        "type": "telegram sender",
+        "z": "e678c1da7c0b75d5",
+        "name": "Telegram Sender",
+        "bot": "093c90bf70dd308c",
+        "haserroroutput": false,
+        "outputs": 1,
+        "x": 1210,
+        "y": 40,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "62d5da83813ad97a",
+        "type": "http request",
+        "z": "e678c1da7c0b75d5",
+        "name": "LatLong Reverse",
+        "method": "GET",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 770,
+        "y": 40,
+        "wires": [
+            [
+                "7d943cd5c8622a9c"
+            ]
+        ]
+    },
+    {
+        "id": "5f2cc0552200fa71",
+        "type": "function",
+        "z": "e678c1da7c0b75d5",
+        "name": "URL API",
+        "func": "// Ambil Lat dan Lon dari berbagai kemungkinan sumber payload\nconst lat = msg.payload?.lat || 0;\nconst lon = msg.payload?.lon || 0;\nconst deviceId = msg.payload?.deviceId || msg.alertData?.deviceId || \"Unknown\";\n\n// Simpan data konteks ke msg root agar tidak hilang setelah HTTP Request\nmsg.deviceId = deviceId;\nmsg.lat = lat;\nmsg.lon = lon;\n\nmsg.url = `https://nominatim.openstreetmap.org/reverse?lat=${lat}&lon=${lon}&format=json`;\nmsg.headers = {\n    \"User-Agent\": \"IoT-OHS-Monitoring-Bot/1.0 (admin@example.com)\"\n};\nmsg.timeout = 5000;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 340,
+        "y": 40,
+        "wires": [
+            [
+                "62103c2e676c0e7e"
+            ]
+        ]
+    },
+    {
+        "id": "7d943cd5c8622a9c",
+        "type": "function",
+        "z": "e678c1da7c0b75d5",
+        "name": "Alert Message",
+        "func": "let data = {};\ntry {\n    data = JSON.parse(msg.payload);\n} catch (e) {\n    data = {};\n}\n\nconst namaTempat = data.display_name || \"Nama lokasi tidak ditemukan (Detail Alamat Offline)\";\nconst lat = msg.lat || data.lat || 0;\nconst lon = msg.lon || data.lon || 0;\nconst deviceId = msg.deviceId || \"Unknown\";\nconst tipe = \"Peringatan (Pekerja Jatuh)\";\nconst gmapsLink = (lat !== 0 && lon !== 0) ? `https://www.google.com/maps?q=${lat},${lon}` : \"Koordinat tidak valid\";\n\n// Membaca CHAT_ID dari env dengan aman\nconst chatId = env.get(\"CHAT_ID\");\n\nif (!chatId) {\n    node.warn(\"CHAT_ID belum diatur di Environment Variable!\");\n}\n\nmsg.payload = {\n    type: \"message\",\n    chatId: chatId,\n    options: {\n        parse_mode: \"Markdown\"\n    },\n    content: `🚨 **NOTIFIKASI ALERT TERDETEKSI** 🚨\n------------------------------------------\n👤 **Device ID:** ${deviceId}\n⚠️ **Tipe:** ${tipe.toUpperCase()}\n📍 **Lokasi:** ${namaTempat}\n🌍 **Google Maps:** ${gmapsLink}`\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1000,
+        "y": 40,
+        "wires": [
+            [
+                "799743eb8ad19a6d"
+            ]
+        ]
+    },
+    {
+        "id": "d148e98c07fe1514",
+        "type": "catch",
+        "z": "e678c1da7c0b75d5",
+        "name": "",
+        "scope": [
+            "62d5da83813ad97a"
+        ],
+        "uncaught": false,
+        "x": 550,
+        "y": 100,
+        "wires": [
+            [
+                "d0970886b32406f0"
+            ]
+        ]
+    },
+    {
+        "id": "d0970886b32406f0",
+        "type": "function",
+        "z": "e678c1da7c0b75d5",
+        "name": "Fallback Notif OSM Error",
+        "func": "// Catat error di console sistem\nnode.error(\"HTTP Request Error pada API Nominatim OSM: \" + msg.error.message);\n\n// Ambil lat/lon dari msg original (jika tersimpan) atau beri tanda fallback\nconst fallbackLat = msg.lat || msg.req?.params?.lat || \"\";\nconst fallbackLon = msg.lon || msg.req?.params?.lon || \"\";\n\nmsg.payload = {\n    display_name: \"Gagal mengambil alamat (API Offline/Timeout)\",\n    lat: fallbackLat,\n    lon: fallbackLon\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 750,
+        "y": 100,
+        "wires": [
+            [
+                "7d943cd5c8622a9c"
+            ]
+        ]
+    },
+    {
+        "id": "62103c2e676c0e7e",
+        "type": "delay",
+        "z": "e678c1da7c0b75d5",
+        "name": "Rate Limiter 1 req/sec",
+        "pauseType": "rate",
+        "timeout": "1",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": true,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 540,
+        "y": 40,
+        "wires": [
+            [
+                "62d5da83813ad97a"
+            ]
+        ]
+    },
+    {
+        "id": "38e5e4179cc2ce8a",
+        "type": "inject",
+        "z": "e678c1da7c0b75d5",
+        "name": "Inject Lat and Lon",
+        "props": [
+            {
+                "p": "payload.lat",
+                "v": "-0.07333414395649568",
+                "vt": "num"
+            },
+            {
+                "p": "payload.lon",
+                "v": "109.36193850240105",
+                "vt": "num"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 150,
+        "y": 40,
+        "wires": [
+            [
+                "5f2cc0552200fa71"
+            ]
+        ]
+    },
+    {
+        "id": "f0c1f58f2d40dbdd",
+        "type": "link in",
+        "z": "e678c1da7c0b75d5",
+        "name": "link in 2",
+        "links": [
+            "0e0f7e9b75355a67"
+        ],
+        "x": 205,
+        "y": 100,
+        "wires": [
+            [
+                "5f2cc0552200fa71"
+            ]
+        ]
+    }
+]

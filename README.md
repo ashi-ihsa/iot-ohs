@@ -14,6 +14,19 @@ Proyek ini dibagi menjadi 3 komponen utama (folder):
 └── local-monitoring/    # Dashboard Node-RED lokal untuk visualisasi dan pemantauan (Read-Only)
 ```
 
+## Menjalankan monitoring lokal
+
+Jalankan perintah berikut dari folder `local-monitoring`:
+
+```sh
+npm install
+npm start
+```
+
+Pada penggunaan pertama, `npm start` meminta konfigurasi PostgreSQL, `CHAT_ID` Telegram (opsional), dan port Node-RED. PostgreSQL dapat dikonfigurasi dengan connection URL atau dengan mengisi detail host/port/database/user/password. Konfigurasi disimpan di `.env` dan flow awal disalin ke `nodered-data` hanya jika belum ada, sehingga flow yang kemudian diedit melalui editor tidak tertimpa.
+
+Setelah Node-RED berjalan, editor tersedia di `http://localhost:1880` dan dashboard di `http://localhost:1880/dashboard/main` (port mengikuti konfigurasi). `npm run init` menjalankan alur yang sama.
+
 ## Keamanan sebelum push
 
 - Simpan kredensial lokal di file `.env`; jangan commit file tersebut. File `.env.example` hanya berisi placeholder dan boleh dijadikan template.
