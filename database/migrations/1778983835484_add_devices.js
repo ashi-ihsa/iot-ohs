@@ -1,4 +1,6 @@
-exports.up = (pgm) => {
+export const shorthands = undefined;
+
+export const up = (pgm) => {
   pgm.sql(`
     CREATE TABLE IF NOT EXISTS device (
       id varchar(255) PRIMARY KEY,
@@ -39,7 +41,7 @@ exports.up = (pgm) => {
   `);
 };
 
-exports.down = (pgm) => {
+export const down = (pgm) => {
   pgm.sql(`
     DROP TABLE IF EXISTS device_data;
     DROP TABLE IF EXISTS device;
