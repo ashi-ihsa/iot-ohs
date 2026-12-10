@@ -8,8 +8,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node index.js",
-    "start:two": "node indexCombine.js"
+    "start": "node indexCombine.js",
+    "start:two": "node index.js"
   },
   "dependencies": {
     "dotenv": "^18.0.10",
